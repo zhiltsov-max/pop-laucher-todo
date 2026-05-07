@@ -1,0 +1,10 @@
+{
+    // Path to the log file (relative to plugin directory)
+    "log_file": "todos.log",
+
+    // Path to the JSON task list file
+    "task_list": "tasks.json",
+
+    // Path to file storing the current query (for pending activation)
+    "current_query": "current_query"
+}

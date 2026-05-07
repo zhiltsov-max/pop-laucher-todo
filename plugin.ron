@@ -1,0 +1,14 @@
+(
+    name: "Todo",
+    description: "Add a todo item to your list",
+    bin: (
+        path: "todo.py",
+    ),
+    icon: Name("checkbox-checked"),
+    query: (
+        regex: "^todo(:|\\s)",
+        isolate: true,
+        persistent: true,
+        no_sort: true,
+    )
+)
