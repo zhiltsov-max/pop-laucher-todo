@@ -1,0 +1,15 @@
+[project]
+name = "pop-laucher-todo"
+version = "0.1.0"
+description = "A todo list plugin for Pop!_OS launcher"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.12",
+]
+
+[tool.ruff]
+line-length = 100
