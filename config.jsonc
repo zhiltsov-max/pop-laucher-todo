@@ -5,6 +5,6 @@
     // Path to the JSON task list file
     "task_list": "tasks.json",
 
-    // Path to file storing the current query (for pending activation)
-    "current_query": "current_query"
+    // Enable logging of incoming requests (for debugging)
+    "enable_logging": false
 }

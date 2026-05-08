@@ -4,11 +4,10 @@
     bin: (
         path: "todo.py",
     ),
-    icon: Name("checkbox-checked"),
+    icon: Name("task-due"),
     query: (
         regex: "^todo(:|\\s)",
         isolate: true,
-        persistent: true,
         no_sort: true,
     )
 )
