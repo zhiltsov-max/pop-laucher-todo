@@ -1,0 +1,10 @@
+{
+    // Path to the log file (relative to plugin directory)
+    "log_file": "todos.log",
+
+    // Path to the JSON task list file
+    "task_list": "tasks.json",
+
+    // Enable logging of incoming requests (for debugging)
+    "enable_logging": false
+}

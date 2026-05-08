@@ -8,3 +8,8 @@ wheels/
 
 # Virtual environments
 .venv
+
+# This project
+# Generated data files
+todos.log
+tasks.json
